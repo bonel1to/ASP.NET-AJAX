@@ -2,6 +2,12 @@
 
 Проект находится в папке AAEX  
 
-## 
+## Запуск
+
+```bash
+cd AAEX
+npm ci
+npm run dev
+```
 
 
